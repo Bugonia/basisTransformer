@@ -1,0 +1,78 @@
+{
+  "config": {
+    "data": "enwik8.txt",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "variants": [
+      "linear",
+      "q",
+      "qk",
+      "qv",
+      "qkv",
+      "qkv_no_gelu"
+    ],
+    "seeds": [
+      43
+    ],
+    "width": 128,
+    "layers": 4,
+    "heads": 4,
+    "context": 128,
+    "batch": 32,
+    "steps": 800,
+    "eval_every": 100,
+    "eval_batches": 16,
+    "learning_rate": 0.0006,
+    "warmup_iters": 40,
+    "lr_decay_iters": 799,
+    "min_lr": 5.9999999999999995e-05
+  },
+  "data_sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "variant": "q",
+  "seed": 43,
+  "parameters": 836736,
+  "validation": [
+    {
+      "step": 0,
+      "bits_per_byte": 8.068263375763149,
+      "self_attention_mass": 0.034846410155296326
+    },
+    {
+      "step": 100,
+      "bits_per_byte": 4.100717866850826
+    },
+    {
+      "step": 200,
+      "bits_per_byte": 3.8080900743383608
+    },
+    {
+      "step": 300,
+      "bits_per_byte": 3.690743215966951
+    },
+    {
+      "step": 400,
+      "bits_per_byte": 3.6024428514650624
+    },
+    {
+      "step": 500,
+      "bits_per_byte": 3.517218912621808
+    },
+    {
+      "step": 600,
+      "bits_per_byte": 3.4460782890924073
+    },
+    {
+      "step": 700,
+      "bits_per_byte": 3.4025357215469616
+    },
+    {
+      "step": 800,
+      "bits_per_byte": 3.3747512363694714,
+      "self_attention_mass": 0.0646115392446518
+    }
+  ],
+  "elapsed_sec": 6.847670478280634,
+  "test": {
+    "bits_per_byte": 3.371031939561912
+  }
+}

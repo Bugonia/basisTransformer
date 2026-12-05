@@ -1,0 +1,9 @@
+{
+  "source": "https://mattmahoney.net/dc/enwik9.zip",
+  "enwik9_sha1": "2996e86fb978f93cca8f566cc56998923e7fe581",
+  "enwik8_sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "extra_sha256": "a48e64e71cbf51d7be73e9be2437ec970f74d4c95aa094561bab88c99bab1477",
+  "extra_start_in_enwik9": 100028430,
+  "extra_end_in_enwik9_exclusive": 280028430,
+  "extra_bytes": 180000000
+}

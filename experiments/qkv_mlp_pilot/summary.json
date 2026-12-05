@@ -1,0 +1,136 @@
+{
+  "dataset": "enwik8",
+  "dataset_sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "parameters": 836736,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "budgets": {
+    "800": {
+      "linear": {
+        "validation_bpb_mean": 3.3692151148381972,
+        "test_bpb_mean": 3.3604498470543236,
+        "test_bpb_sd": 0.013458227030854229,
+        "test_delta_bpb_by_seed": {
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0
+        },
+        "initial_self_attention_mass_mean": 0.03487957393129667,
+        "final_self_attention_mass_mean": 0.07420528431733449
+      },
+      "q": {
+        "validation_bpb_mean": 3.3681180948358937,
+        "test_bpb_mean": 3.3603437910862914,
+        "test_bpb_sd": 0.013634757094058205,
+        "test_delta_bpb_by_seed": {
+          "42": -0.001718106682119469,
+          "43": 0.009992192015129131,
+          "44": -0.008592253237105663
+        },
+        "initial_self_attention_mass_mean": 0.03495149811108907,
+        "final_self_attention_mass_mean": 0.06942466894785564
+      },
+      "qk": {
+        "validation_bpb_mean": 3.347732303298522,
+        "test_bpb_mean": 3.3369192954183746,
+        "test_bpb_sd": 0.017812310306604514,
+        "test_delta_bpb_by_seed": {
+          "42": -0.027475260371238708,
+          "43": -0.024366158008941152,
+          "44": -0.01875023652766661
+        },
+        "initial_self_attention_mass_mean": 0.0883529782295227,
+        "final_self_attention_mass_mean": 0.10932054370641708
+      },
+      "qv": {
+        "validation_bpb_mean": 3.3895461012374946,
+        "test_bpb_mean": 3.3782728677836387,
+        "test_bpb_sd": 0.025066609997604232,
+        "test_delta_bpb_by_seed": {
+          "42": 0.014731689907606427,
+          "43": 0.005259917393988012,
+          "44": 0.03347745488635123
+        },
+        "initial_self_attention_mass_mean": 0.03497921675443649,
+        "final_self_attention_mass_mean": 0.07992170502742131
+      },
+      "qkv": {
+        "validation_bpb_mean": 3.399827568071375,
+        "test_bpb_mean": 3.387827535934973,
+        "test_bpb_sd": 0.02201496537117188,
+        "test_delta_bpb_by_seed": {
+          "42": 0.015825499567093892,
+          "43": 0.03725488182990144,
+          "44": 0.02905268524495286
+        },
+        "initial_self_attention_mass_mean": 0.06904684752225876,
+        "final_self_attention_mass_mean": 0.1173546314239502
+      },
+      "qkv_no_gelu": {
+        "validation_bpb_mean": 3.4209622867257043,
+        "test_bpb_mean": 3.409275950944476,
+        "test_bpb_sd": 0.016552563617055385,
+        "test_delta_bpb_by_seed": {
+          "42": 0.043498196021523494,
+          "43": 0.05667688259183867,
+          "44": 0.04630323305709583
+        },
+        "initial_self_attention_mass_mean": 0.06983602792024612,
+        "final_self_attention_mass_mean": 0.11586784571409225
+      }
+    },
+    "2400": {
+      "linear": {
+        "validation_bpb_mean": 2.57313006837662,
+        "test_bpb_mean": 2.541373242584601,
+        "test_bpb_sd": 0.003673464937127853,
+        "test_delta_bpb_by_seed": {
+          "42": 0.0,
+          "43": 0.0,
+          "44": 0.0
+        },
+        "initial_self_attention_mass_mean": 0.03487957393129667,
+        "final_self_attention_mass_mean": 0.1779595067103704
+      },
+      "q": {
+        "validation_bpb_mean": 2.601275946431123,
+        "test_bpb_mean": 2.5660528103109645,
+        "test_bpb_sd": 0.0014807744723935106,
+        "test_delta_bpb_by_seed": {
+          "42": 0.02519184671573349,
+          "43": 0.028736925097968324,
+          "44": 0.02010993136538808
+        },
+        "initial_self_attention_mass_mean": 0.03495149811108907,
+        "final_self_attention_mass_mean": 0.1439261039098104
+      },
+      "qk": {
+        "validation_bpb_mean": 2.632884637833199,
+        "test_bpb_mean": 2.597354684663901,
+        "test_bpb_sd": 0.00423971989610993,
+        "test_delta_bpb_by_seed": {
+          "42": 0.05027396850021626,
+          "43": 0.06348154815587614,
+          "44": 0.054188809581806385
+        },
+        "initial_self_attention_mass_mean": 0.0883529782295227,
+        "final_self_attention_mass_mean": 0.1479128748178482
+      },
+      "qkv": {
+        "validation_bpb_mean": 2.6367308005095444,
+        "test_bpb_mean": 2.5985510533108527,
+        "test_bpb_sd": 0.00987679858912927,
+        "test_delta_bpb_by_seed": {
+          "42": 0.044819538728102515,
+          "43": 0.06747068574263926,
+          "44": 0.05924320770801339
+        },
+        "initial_self_attention_mass_mean": 0.06904684752225876,
+        "final_self_attention_mass_mean": 0.14014518757661185
+      }
+    }
+  }
+}

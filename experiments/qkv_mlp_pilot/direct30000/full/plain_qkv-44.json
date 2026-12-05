@@ -1,0 +1,343 @@
+{
+  "config": {
+    "data": "enwik8.txt",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "variants": [
+      "linear",
+      "plain_qkv"
+    ],
+    "seeds": [
+      44
+    ],
+    "width": 128,
+    "projection_hidden": 128,
+    "layers": 4,
+    "heads": 4,
+    "context": 128,
+    "batch": 32,
+    "steps": 30000,
+    "eval_every": 400,
+    "eval_batches": 16,
+    "learning_rate": 0.0006,
+    "warmup_iters": 120,
+    "lr_decay_iters": 29999,
+    "min_lr": 5.9999999999999995e-05
+  },
+  "data_sha256": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+  "variant": "plain_qkv",
+  "seed": 44,
+  "parameters": 1033344,
+  "validation": [
+    {
+      "step": 0,
+      "bits_per_byte": 7.984877931457618,
+      "self_attention_mass": 0.03488266468048096
+    },
+    {
+      "step": 400,
+      "bits_per_byte": 3.512474255249805
+    },
+    {
+      "step": 800,
+      "bits_per_byte": 3.0598523785008753
+    },
+    {
+      "step": 1200,
+      "bits_per_byte": 2.8189285902305508
+    },
+    {
+      "step": 1600,
+      "bits_per_byte": 2.6547138797592624
+    },
+    {
+      "step": 2000,
+      "bits_per_byte": 2.543942950026243
+    },
+    {
+      "step": 2400,
+      "bits_per_byte": 2.467933497650916
+    },
+    {
+      "step": 2800,
+      "bits_per_byte": 2.401507606512268
+    },
+    {
+      "step": 3200,
+      "bits_per_byte": 2.3594124449564835
+    },
+    {
+      "step": 3600,
+      "bits_per_byte": 2.3185118748935922
+    },
+    {
+      "step": 4000,
+      "bits_per_byte": 2.2765909317631317
+    },
+    {
+      "step": 4400,
+      "bits_per_byte": 2.252198116443307
+    },
+    {
+      "step": 4800,
+      "bits_per_byte": 2.229090871438682
+    },
+    {
+      "step": 5200,
+      "bits_per_byte": 2.2109769707192073
+    },
+    {
+      "step": 5600,
+      "bits_per_byte": 2.186215252613282
+    },
+    {
+      "step": 6000,
+      "bits_per_byte": 2.1721254019586955
+    },
+    {
+      "step": 6400,
+      "bits_per_byte": 2.1569819855849235
+    },
+    {
+      "step": 6800,
+      "bits_per_byte": 2.140873918522462
+    },
+    {
+      "step": 7200,
+      "bits_per_byte": 2.1310547410541005
+    },
+    {
+      "step": 7600,
+      "bits_per_byte": 2.114560744923103
+    },
+    {
+      "step": 8000,
+      "bits_per_byte": 2.1134432016577964
+    },
+    {
+      "step": 8400,
+      "bits_per_byte": 2.0951155265032995
+    },
+    {
+      "step": 8800,
+      "bits_per_byte": 2.0866711783459357
+    },
+    {
+      "step": 9200,
+      "bits_per_byte": 2.079406115225538
+    },
+    {
+      "step": 9600,
+      "bits_per_byte": 2.0723517308524473
+    },
+    {
+      "step": 10000,
+      "bits_per_byte": 2.06258311628344
+    },
+    {
+      "step": 10400,
+      "bits_per_byte": 2.058069603594196
+    },
+    {
+      "step": 10800,
+      "bits_per_byte": 2.054544819164763
+    },
+    {
+      "step": 11200,
+      "bits_per_byte": 2.04236517981331
+    },
+    {
+      "step": 11600,
+      "bits_per_byte": 2.0455344761034095
+    },
+    {
+      "step": 12000,
+      "bits_per_byte": 2.0307388086496823
+    },
+    {
+      "step": 12400,
+      "bits_per_byte": 2.0235707437443713
+    },
+    {
+      "step": 12800,
+      "bits_per_byte": 2.014591701525475
+    },
+    {
+      "step": 13200,
+      "bits_per_byte": 2.007601638663807
+    },
+    {
+      "step": 13600,
+      "bits_per_byte": 1.999805149152243
+    },
+    {
+      "step": 14000,
+      "bits_per_byte": 1.9977563198325146
+    },
+    {
+      "step": 14400,
+      "bits_per_byte": 1.992930486649304
+    },
+    {
+      "step": 14800,
+      "bits_per_byte": 1.9848641563585365
+    },
+    {
+      "step": 15200,
+      "bits_per_byte": 1.9799554275376103
+    },
+    {
+      "step": 15600,
+      "bits_per_byte": 1.9758701516490151
+    },
+    {
+      "step": 16000,
+      "bits_per_byte": 1.9708805909821834
+    },
+    {
+      "step": 16400,
+      "bits_per_byte": 1.9678509446045842
+    },
+    {
+      "step": 16800,
+      "bits_per_byte": 1.957913787037731
+    },
+    {
+      "step": 17200,
+      "bits_per_byte": 1.9542534802794178
+    },
+    {
+      "step": 17600,
+      "bits_per_byte": 1.9522710362629223
+    },
+    {
+      "step": 18000,
+      "bits_per_byte": 1.9452151040459738
+    },
+    {
+      "step": 18400,
+      "bits_per_byte": 1.941397777127423
+    },
+    {
+      "step": 18800,
+      "bits_per_byte": 1.93445053794582
+    },
+    {
+      "step": 19200,
+      "bits_per_byte": 1.9316860888158511
+    },
+    {
+      "step": 19600,
+      "bits_per_byte": 1.9285675274077556
+    },
+    {
+      "step": 20000,
+      "bits_per_byte": 1.924545713117329
+    },
+    {
+      "step": 20400,
+      "bits_per_byte": 1.9180755538092191
+    },
+    {
+      "step": 20800,
+      "bits_per_byte": 1.9189366709420892
+    },
+    {
+      "step": 21200,
+      "bits_per_byte": 1.9110478267470123
+    },
+    {
+      "step": 21600,
+      "bits_per_byte": 1.9083535465385955
+    },
+    {
+      "step": 22000,
+      "bits_per_byte": 1.9023754295946043
+    },
+    {
+      "step": 22400,
+      "bits_per_byte": 1.8991559143704524
+    },
+    {
+      "step": 22800,
+      "bits_per_byte": 1.8981582430127972
+    },
+    {
+      "step": 23200,
+      "bits_per_byte": 1.8959419025911284
+    },
+    {
+      "step": 23600,
+      "bits_per_byte": 1.894093089094353
+    },
+    {
+      "step": 24000,
+      "bits_per_byte": 1.887712532747343
+    },
+    {
+      "step": 24400,
+      "bits_per_byte": 1.8855376401445318
+    },
+    {
+      "step": 24800,
+      "bits_per_byte": 1.8832636855348237
+    },
+    {
+      "step": 25200,
+      "bits_per_byte": 1.8810175921145555
+    },
+    {
+      "step": 25600,
+      "bits_per_byte": 1.8794934818626092
+    },
+    {
+      "step": 26000,
+      "bits_per_byte": 1.8774685581313506
+    },
+    {
+      "step": 26400,
+      "bits_per_byte": 1.8749674144398527
+    },
+    {
+      "step": 26800,
+      "bits_per_byte": 1.8728078282929685
+    },
+    {
+      "step": 27200,
+      "bits_per_byte": 1.8718574521643006
+    },
+    {
+      "step": 27600,
+      "bits_per_byte": 1.8696275251132135
+    },
+    {
+      "step": 28000,
+      "bits_per_byte": 1.867464327330661
+    },
+    {
+      "step": 28400,
+      "bits_per_byte": 1.8651346503420734
+    },
+    {
+      "step": 28800,
+      "bits_per_byte": 1.8670464094890644
+    },
+    {
+      "step": 29200,
+      "bits_per_byte": 1.8642021604090953
+    },
+    {
+      "step": 29600,
+      "bits_per_byte": 1.8647494092041408
+    },
+    {
+      "step": 30000,
+      "bits_per_byte": 1.8639619006458399,
+      "self_attention_mass": 0.18536479771137238
+    }
+  ],
+  "elapsed_sec": 251.25389919802547,
+  "test": {
+    "bits_per_byte": 1.837755356290016
+  }
+}
