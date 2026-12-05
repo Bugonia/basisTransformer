@@ -6,25 +6,25 @@ In the largest comparison, the three-layer MLP improved the enwik9 holdout loss 
 
 ## Final test results
 
-Losses are in bits per byte. Each row averages paired runs on the same held-out evaluation samples. The largest model uses three linear layers with two GELU activations in each projection. The other rows use two linear layers with one GELU.
+Losses are in bits per byte. Each row averages paired runs on the same held-out evaluation samples. Parameter counts cover the full decoder, including its QKV projections. The largest model uses three linear layers with two GELU activations in each projection. The other rows use two linear layers with one GELU.
 
-| Decoder | Training bytes available | Steps | Test split | Linear | MLP | Absolute gain | Seeds |
-| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| 4 layers, width 128 | 90M | 2,400 | enwik8 | 2.5414 | 2.4929 | 0.0485 | 3 |
-| 4 layers, width 128 | 90M | 10,000 | enwik8 | 2.0198 | 2.0035 | 0.0163 | 3 |
-| 4 layers, width 128 | 90M | 30,000 | enwik8 | 1.8648 | 1.8443 | 0.0205 | 3 |
-| 6 layers, width 192 | 90M | 30,000 | enwik8 | 1.6864 | 1.6653 | 0.0211 | 3 |
-| 6 layers, width 192 | 270M | 30,000 | enwik8 | 1.6779 | 1.6586 | 0.0193 | 3 |
-| 6 layers, width 192 | 90M | 30,000 | enwik9 shared holdout | 1.6980 | 1.6801 | 0.0179 | 3 |
-| 6 layers, width 192 | 270M | 30,000 | enwik9 shared holdout | 1.6787 | 1.6612 | 0.0175 | 3 |
-| 8 layers, width 512 | 984.9M | 30,000 | enwik8 | 1.5251 | 1.5077 | 0.0173 | 2 |
-| 8 layers, width 512 | 984.9M | 30,000 | enwik9 shared holdout | 1.4496 | 1.4362 | 0.0134 | 2 |
+| Decoder | Training bytes available | Steps | Test split | Linear params | MLP params | Linear loss | MLP loss | Absolute gain | Seeds |
+| --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 4 layers, width 128 | 90M | 2,400 | enwik8 | 836,736 | 1,033,344 | 2.5414 | 2.4929 | 0.0485 | 3 |
+| 4 layers, width 128 | 90M | 10,000 | enwik8 | 836,736 | 1,033,344 | 2.0198 | 2.0035 | 0.0163 | 3 |
+| 4 layers, width 128 | 90M | 30,000 | enwik8 | 836,736 | 1,033,344 | 1.8648 | 1.8443 | 0.0205 | 3 |
+| 6 layers, width 192 | 90M | 30,000 | enwik8 | 2,730,432 | 3,393,984 | 1.6864 | 1.6653 | 0.0211 | 3 |
+| 6 layers, width 192 | 270M | 30,000 | enwik8 | 2,730,432 | 3,393,984 | 1.6779 | 1.6586 | 0.0193 | 3 |
+| 6 layers, width 192 | 90M | 30,000 | enwik9 shared holdout | 2,730,432 | 3,393,984 | 1.6980 | 1.6801 | 0.0179 | 3 |
+| 6 layers, width 192 | 270M | 30,000 | enwik9 shared holdout | 2,730,432 | 3,393,984 | 1.6787 | 1.6612 | 0.0175 | 3 |
+| 8 layers, width 512 | 984.9M | 30,000 | enwik8 | 25,371,136 | 37,954,048 | 1.5251 | 1.5077 | 0.0173 | 2 |
+| 8 layers, width 512 | 984.9M | 30,000 | enwik9 shared holdout | 25,371,136 | 37,954,048 | 1.4496 | 1.4362 | 0.0134 | 2 |
 
 In the 4-layer, 30,000-step run, the mean validation gap was 0.0208, 0.0199, and 0.0222 bits/byte in favor of the MLP at steps 10,000, 20,000, and 30,000. In the 8-layer run, the MLP started behind and ended with a 0.0101 bits/byte validation advantage. Comparisons between the 6-layer and 8-layer runs combine changes in decoder size, training corpus, and projection depth.
 
 ## Residual MLP pilots
 
-The initial pilots used residual bottlenecks with input RMS normalization and output layer normalization. A hidden width of 64 at model width 128 kept the parameter count equal. At 800 steps, applying the residual MLP to Q and K yielded 3.3369 bits/byte on the enwik8 test set compared with 3.3605 for the linear baseline. At 2,400 steps the linear baseline reached 2.5414, followed by Q only at 2.5661, Q and K at 2.5974, and QKV at 2.5986. Expanding the residual QKV bottleneck to 256 reached 2.5114 at 2,400 steps with 70.5% more parameters than the baseline. [Matched-parameter pilot](summary.json) · [Wider residual pilot](wide_summary.json)
+The initial pilots used residual bottlenecks with input RMS normalization and output layer normalization. At model width 128, the linear baseline and the residual bottleneck variants with hidden width 64 each used **836,736 parameters**. At 800 steps, applying the residual MLP to Q and K yielded 3.3369 bits/byte on the enwik8 test set compared with 3.3605 for the linear baseline. At 2,400 steps the linear baseline reached 2.5414, followed by Q only at 2.5661, Q and K at 2.5974, and QKV at 2.5986. Expanding the residual QKV bottleneck to 256 reached 2.5114 at 2,400 steps with **1,426,560 parameters**, 70.5% above the linear baseline. [Matched-parameter pilot](summary.json) · [Wider residual pilot](wide_summary.json)
 
 ## Data and metric files
 
